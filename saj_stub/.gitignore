@@ -1,0 +1,8 @@
+build/
+sdkconfig
+sdkconfig.old
+*.obj
+*.exe
+
+saj_*.log
+__pycache__/

@@ -1,0 +1,32 @@
+# Local setup and private data
+.codex/
+.agents/
+.aws/
+.vscode/
+.clangd
+.env
+.env.*
+*.log
+*.zip
+*.pdf
+DUMPS/
+*.bak
+*.dump
+before.bin
+top_dump/offline/docs/
+
+# ESP-IDF and desktop build products
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+__pycache__/
+*.pyc
+*.obj
+*.elf
+*.map
+*.bin
+*.exe
+!saj_stub/firmware/saj_stub_full.bin
+!top_dump/offline/top_dump_full.bin
+!top_dump/offline/TopCapture.exe
